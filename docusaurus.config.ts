@@ -20,6 +20,10 @@ const config: Config = {
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
+  // Cloudflare serves directory-style URLs (/docs/ch01/); without this,
+  // canonical/sitemap use /docs/ch01 and Search Console flags duplicates.
+  trailingSlash: true,
+
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'ruanqizhen', // Usually your GitHub org/user name.
