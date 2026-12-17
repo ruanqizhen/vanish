@@ -63,6 +63,13 @@ const sidebars: SidebarsConfig = {
         'ch25',
         'ch26',
         'ch27',
+      ],
+    },
+    {
+      type: 'category',
+      label: '尾声：阳光下的日常',
+      collapsed: false,
+      items: [
         'ch28',
         'ch29',
         'ch30',
