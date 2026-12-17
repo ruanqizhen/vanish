@@ -15,12 +15,12 @@ export default function Home(): ReactNode {
             <div className="col col--6 vanish-hero-left">
               <h1 className="vanish-hero-title">消散的终点</h1>
               <p className="vanish-hero-subtitle">
-                一部关于“规则如何塑造人性的选择”的长篇巨著
+                一个外卖员拒绝成为神的故事
               </p>
               <div className="vanish-awards-badge-row">
                 <span className="vanish-award-badge">🥇 2025年度全网“全渠道销售总冠军”</span>
                 <span className="vanish-award-badge">🚀 2026年度“年度最佳创新作品”</span>
-                <span className="vanish-award-badge">🌌 华语科幻星云奖“最佳流派融合奖”</span>
+                <span className="vanish-award-badge">🌌 华语科幻星云奖“最佳流派融合奖”（戏仿）</span>
               </div>
               <Link
                 className="vanish-cta-button"
